@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Max Verstappen: Career</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+PHJlY3Qgd2lkdGg9IjMyIiBoZWlnaHQ9IjMyIiByeD0iNiIgZmlsbD0iIzE0MjI0YSIvPjx0ZXh0IHg9IjE2IiB5PSIyNSIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iOTAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjZmZkMTAwIj4zPC90ZXh0Pjwvc3ZnPg==" type="image/svg+xml">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;700&family=Sofia+Sans+Extra+Condensed:ital,wght@1,900&display=swap");
+*{box-sizing:border-box}
+body{margin:0;background:#eef1f7;color:#101a3a;font:18px/1.65 "Sofia Sans",Arial,sans-serif}
+header{background:#0b1541;color:#fff;padding:28px max(20px,calc(50% - 450px)) 0;border-bottom:14px solid;border-image:repeating-linear-gradient(90deg,#e10600 0 36px,#fff 36px 72px) 14}
+h1,h2,h3,.big{font-family:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;font-style:italic;font-weight:900;line-height:1}
+h1{font-size:clamp(42px,11.5vw,140px);margin:0;text-transform:uppercase}
+nav ul{display:flex;flex-wrap:wrap;gap:4px;list-style:none;padding:0;margin:20px 0 0}
+nav a{display:block;padding:10px 20px;color:#fff;text-decoration:none;font-weight:700;background:#1b2a6b;transform:skewX(-10deg)}
+nav a:hover,nav a:focus,nav a.on{background:#ffd100;color:#0b1541}
+main{max-width:940px;margin:auto;padding:28px 20px}
+h2{font-size:48px;margin:40px 0 12px;border-bottom:4px solid #e10600;padding-bottom:6px}
+h3{font-size:32px;margin:24px 0 8px}
+a{color:#c00500}
+.hero{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:center;background:#ffd100;padding:24px;border-radius:4px 60px 4px 4px}
+.hero .big{font-size:clamp(150px,30vw,240px);color:#0b1541}
+img,iframe,audio{max-width:100%}
+img{height:auto;display:block;margin:20px auto}
+.hero img{margin:0;border:6px solid #fff;transform:rotate(-2deg)}
+iframe{width:100%;aspect-ratio:16/9;height:auto;border:0;background:#000}
+audio{width:100%}
+blockquote{margin:28px 0;padding:24px;background:#0b1541;color:#fff;border-left:12px solid #e10600;font-size:22px}
+main>ul,main>ol{background:#fff;padding:18px 18px 18px 44px;border-top:6px solid #0b1541}
+li::marker{color:#e10600;font-weight:700}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{padding:12px;text-align:center;border-bottom:1px solid #c5cbe0}
+th{background:#0b1541;color:#fff}
+tr:nth-child(even) td{background:#e4e8f4}
+caption{font-weight:700;padding:8px;text-align:left}
+mark{background:#ffd100;padding:0 4px}
+footer{background:#0b1541;color:#fff;text-align:center;padding:20px}
+
+header{background:radial-gradient(circle at 85% 0,#3b4fc4,#0b1541 60%);overflow:hidden}
+h1{animation:in .8s ease-out}
+.track{height:46px;position:relative;margin-top:8px}
+.track img{position:absolute;margin:0;width:120px;height:39px;left:-100px;animation:drive 5s linear infinite}
+.lights{display:flex;gap:10px}
+.lights i{width:22px;height:22px;border-radius:50%;background:#400;animation:light 6s infinite}
+.lights i:nth-child(2){animation-delay:.4s}.lights i:nth-child(3){animation-delay:.8s}.lights i:nth-child(4){animation-delay:1.2s}.lights i:nth-child(5){animation-delay:1.6s}
+.hero{background:linear-gradient(135deg,#ffd100,#ff7a00 55%,#e10600)}
+.hero img{transition:transform .3s;box-shadow:0 16px 30px #0006}
+.hero img:hover{transform:rotate(2deg) scale(1.06)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:24px 0}
+.stats div{background:#0b1541;color:#fff;padding:18px;border-bottom:8px solid #e10600;text-align:center;transition:transform .25s}
+.stats div:hover{transform:translateY(-8px);border-color:#ffd100}
+.stats .big{display:block;font-size:64px;color:#ffd100}
+tr:hover td{background:#ffd100!important}
+@keyframes drive{to{left:100%}}
+@keyframes in{from{opacity:0;transform:translateX(-60px)}}
+@keyframes light{0%,5%,70%,100%{background:#400;box-shadow:none}10%,65%{background:#ff1500;box-shadow:0 0 16px #ff1500}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+<h1>Max Verstappen</h1>
+<nav><ul>
+<li><a href="index.html">Home</a></li>
+<li><a class="on" href="career.html">Career</a></li>
+<li><a href="media.html">Music and video</a></li>
+</ul></nav>
+<div class="track" aria-hidden="true"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjIwIDkwIDM3MCAxMjAiPjxwYXRoIGQ9Ik00MCAxNjBoNTBsNDAtMjVoNzBsMzAtMjhoMzVsMTAgNDAgNzAgMTN2MTVINDB6IiBmaWxsPSIjZTEwNjAwIi8+PHJlY3QgeD0iMjUiIHk9IjEwNSIgd2lkdGg9IjQ1IiBoZWlnaHQ9IjE0IiBmaWxsPSIjZmZkMTAwIi8+PHBhdGggZD0iTTQ1IDExOWg4djQ1aC04ek0zMjAgMTc1aDU1djhoLTU1eiIgZmlsbD0iI2ZmZDEwMCIvPjxnIGZpbGw9IiMxMTEiIHN0cm9rZT0iI2RkZCIgc3Ryb2tlLXdpZHRoPSI3Ij48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxNzAiIHI9IjMyIi8+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTcwIiByPSIzMiIvPjwvZz48L3N2Zz4=" alt=""></div>
+</header>
+<main>
+<div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<h2>Road to the top</h2>
+<ol><li>Karting (from age 4)</li><li>Formula 3 (2014)</li><li>Toro Rosso, Formula 1 debut (2015)</li><li>Red Bull, first win (2016)</li><li>First world title (2021)</li></ol>
+<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMjQwIj48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjI0MCIgZmlsbD0iIzE0MjI0YSIvPjxwYXRoIGQ9Ik00MCAxNjBoNTBsNDAtMjVoNzBsMzAtMjhoMzVsMTAgNDAgNzAgMTN2MTVINDB6IiBmaWxsPSIjZTEwNjAwIi8+PHJlY3QgeD0iMjUiIHk9IjEwNSIgd2lkdGg9IjQ1IiBoZWlnaHQ9IjE0IiBmaWxsPSIjZmZkMTAwIi8+PHBhdGggZD0iTTQ1IDExOWg4djQ1aC04ek0zMjAgMTc1aDU1djhoLTU1eiIgZmlsbD0iI2ZmZDEwMCIvPjxnIGZpbGw9IiMxMTEiIHN0cm9rZT0iI2RkZCIgc3Ryb2tlLXdpZHRoPSI3Ij48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxNzAiIHI9IjMyIi8+PGNpcmNsZSBjeD0iMzAwIiBjeT0iMTcwIiByPSIzMiIvPjwvZz48L3N2Zz4=" width="400" height="240" alt="Drawing of a red racing car on a blue background">
+<h2>Season results</h2>
+<div class="scroll"><table><caption>Seasons 2021–2026</caption><tr><th>Season</th><th>Position</th><th>Wins</th></tr><tr><td>2021</td><td>1</td><td>10</td></tr><tr><td>2022</td><td>1</td><td>15</td></tr><tr><td>2023</td><td>1</td><td>19</td></tr><tr><td>2024</td><td>1</td><td>9</td></tr><tr><td>2025</td><td>2</td><td>8</td></tr><tr><td>2026</td><td>2</td><td>5</td></tr><tr><td colspan="3"><strong>4 world titles</strong></td></tr></table></div>
+<p>In 2026 Max finished <mark>2nd</mark> with 341 points and won the final race in Abu Dhabi.</p>
+<p><a href="index.html">Back to home</a></p>
+</main>
+<footer><small>School project, 2026</small></footer>
+</body>
+</html>
